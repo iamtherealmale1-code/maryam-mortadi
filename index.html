@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="projectshtml" herf="./project.html">
+</head>
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+    body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+.row {
+  display: flex;
+}
+
+
+.left {
+  flex: 35%;
+  padding: 15px 0;
+}
+
+.left h2 {
+  padding-left: 8px;
+}
+
+
+.right {
+  flex: 65%;
+  padding: 15px;
+}
+
+#mySearch {
+  width: 100%;
+  font-size: 18px;
+  padding: 11px;
+  border: 1px solid #ddd;
+}
+
+
+#myportfolio {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+#myportfolio li a {
+  padding: 12px;
+  text-decoration: none;
+  color: black;
+  display: block
+}
+
+#myportfolio li a:hover {
+  background-color: #eee;
+}
+</style>
+</head>
+<body>
+
+<h1>Maryams Portfolio</h1>
+
+
+<div class="row">
+  <div class="left" style="background-color:hwb(312 55% 15%);">
+    <h2>Select</h2>
+    <input type="text" id="mySearch" onkeyup="myFunction()" placeholder="Search.." title="Type in a category">
+    <ul id="profilo">
+      <li><a href="./aboutme.html">About Me</a></li>
+      <li><a href="./projects.html">Projects Complete</a></li>
+      <li><a href="./index.html">Home</a>
+      <li><a href="./whattoknow.html">What To Know About The Class</a></li>
+      <li><a href="./contactinfo.html">Contact Info</a></li>
+
+    </ul>
+  </div>
+  
+  <div class="right" style="background-color:hwb(312 55% 15%);">
+    <h2>Page Content</h2>
+    <p>Welcome to my page! Here you will see my progress throughout the years I’ve spent in this class.
+Web design is the process of creating websites. It focuses on how a website looks and how it works. Web designers choose colors, fonts, pictures, and layouts to make pages look nice and easy to use. Web design is also about making sure people can easily find information and use the website on different devices like phones and computers. In this class, I learned how to design and build websites using basic coding like HTML and CSS, along with creative ideas to make each project special.On this page, you will see my progress from the beginning until now. You will learn about me, the projects I created, and how I improved over time. I will also share how I felt during these years, the challenges I faced, and what I enjoyed the most. At the end, you will find my contact information if you would like to reach out.
+I hope you enjoy looking at my work and seeing how much I have grown!!
+    </p>
+  </div>
+</div>
+ 
+<script>
+function myFunction() {
+  var input, filter, ul, li, a, i;
+  input = document.getElementById("mySearch");
+  filter = input.value.toUpperCase();
+  ul = document.getElementById("myportfolio");
+  li = ul.getElementsByTagName("li");
+  for (i = 0; i < li.length; i++) {
+    a = li[i].getElementsByTagName("a")[0];
+    if (a.innerHTML.toUpperCase().indexOf(filter) > -1) {
+      li[i].style.display = "";
+    } else {
+      li[i].style.display = "none";
+    }
+  }
+}
+</script>
+
+</body>
+</html>
+
+
+</body>
+</html>
